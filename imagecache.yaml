@@ -1,0 +1,8 @@
+apiVersion: fledged.k8s.io/v1alpha3
+kind: ImageCache
+metadata:
+  name: mycache
+spec:
+  images:
+    - nginx:latest
+    - redis:latest
